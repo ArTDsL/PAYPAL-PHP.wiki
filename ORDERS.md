@@ -1,4 +1,4 @@
-# ORDERS
+<ins>**TIP:**</ins> Remember that all functions use class "**PAYPALPHP::**".
 
 ## NEW ORDER
 - To create a new order we will use "**CreateOrder**" function.
